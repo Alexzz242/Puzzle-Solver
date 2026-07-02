@@ -1,0 +1,15 @@
+l - kangaroo on the left 
+r - kangaroo on the right 
+l * r + l + r 
+
+Each left kangaroo needs to pass every right kangaroo l * r
+ each kangaroo has to make at least one move across the empty slot l + r 
+
+l * r + l + r 
+
+(l + 1) * (r + 1) - 1
+
+l * chunks 
+
+ l * r = every left kangaroo must cross every right kangaroo
+ l + r = each kangaroo also needs at least one extra move in/out of the empty slot
